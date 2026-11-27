@@ -1,0 +1,261 @@
+{
+  "version": "2.0",
+  "note": "21 bilingual (EN + ID) hook formulas for YouTube. First 15 seconds must confirm the click promise, open a curiosity gap, and prove the payoff exists.",
+  "rules": [
+    "Confirm the title in the first sentence. Never open with channel intros or early subscribe pitches.",
+    "One idea per hook. Specific numbers and names beat vague adjectives.",
+    "Show the artifact or proof inside 20 seconds."
+  ],
+  "hooks": [
+    {
+      "id": "the-statistic",
+      "name": "The Statistic",
+      "shape": "A concrete number stated flat, then the consequence.",
+      "example": "97% of channels quit before video 30. Ini bedanya yang 3%.",
+      "match": [
+        "\\b\\d+(\\.\\d+)?\\s?%",
+        "\\b\\d+ (out of|in|dari) \\d+\\b",
+        "\\b\\d{2,}(,\\d{3})+\\b"
+      ]
+    },
+    {
+      "id": "someone-elses-result",
+      "name": "Someone Else's Result",
+      "shape": "A named person or channel outcome, then the mechanism.",
+      "example": "Channel ini naik dari 400 ke 200 ribu subscriber dalam 7 bulan.",
+      "match": [
+        "\\bthis (channel|guy|creator|account)\\b",
+        "\\b(channel|akun|kreator) ini\\b",
+        "\\b(went|naik|tembus) from .* to\\b",
+        "\\bdari .* (ke|jadi)\\b",
+        "\\b(in|dalam) (a|one|two|three|\\d+) (week|month|year|minggu|bulan|tahun)s?\\b"
+      ]
+    },
+    {
+      "id": "the-mistake",
+      "name": "The Mistake",
+      "shape": "Name the common error the viewer is making right now.",
+      "example": "30 detik pertama kamu itu alasan kenapa penonton kabur.",
+      "match": [
+        "\\byou('re| are) (probably |still )?(doing|making)\\b",
+        "\\b(kamu|kalian|lo) (masih |sering )?(salah|lakuin|bikin)\\b",
+        "\\bthe (mistake|reason) (everyone|most people|nobody)\\b",
+        "\\bkesalahan (terbesar|umum|yang sering)\\b",
+        "\\b(stop|berhenti) (doing|lakuin|bikin)\\b"
+      ]
+    },
+    {
+      "id": "contrarian-flip",
+      "name": "Contrarian Flip",
+      "shape": "State accepted advice, then reject it with proof.",
+      "example": "Semua orang bilang harus upload tiap hari. Itu salah.",
+      "match": [
+        "\\beveryone (says|thinks|tells you)\\b",
+        "\\bsemua orang (bilang|pikir|ngira)\\b",
+        "\\b(is|ternyata) (actually )?(wrong|salah)\\b",
+        "\\bnobody (tells|talks about)\\b",
+        "\\bjarang ada yang (bahas|kasih tahu)\\b"
+      ]
+    },
+    {
+      "id": "the-reveal",
+      "name": "The Reveal",
+      "shape": "Promise a specific artifact on screen, then show it early.",
+      "example": "Ini dia kode dan sistem yang bikin video 3D-nya jalan otomatis.",
+      "match": [
+        "\\bI('m| am) going to show you\\b",
+        "\\b(saya|aku|gue) bakal (tunjukin|kasih lihat)\\b",
+        "\\bhere('s| is) (the|exactly)\\b",
+        "\\bini (dia|caranya|sistemnya|filenya)\\b",
+        "\\bon screen\\b"
+      ]
+    },
+    {
+      "id": "the-superlative",
+      "name": "The Superlative",
+      "shape": "The single best, worst, or fastest in a clear category.",
+      "example": "Ini cara paling cepat bikin robot line follower tanpa buang waktu.",
+      "match": [
+        "\\bthe (best|worst|fastest|easiest|only)\\b",
+        "\\b(paling|ter) ?(cepat|bagus|parah|mudah|simpel|gampang)\\b",
+        "\\bnumber one\\b"
+      ]
+    },
+    {
+      "id": "the-clock",
+      "name": "The Clock",
+      "shape": "Bound the payoff strictly in time.",
+      "example": "Dalam 6 menit ke depan, kamu punya sistem lengkapnya.",
+      "match": [
+        "\\bin (the next )?\\d+ (seconds|minutes|hours)\\b",
+        "\\bdalam \\d+ (detik|menit|jam)\\b",
+        "\\bby the end of this video\\b",
+        "\\b(under|di bawah|kurang dari) \\d+\\b"
+      ]
+    },
+    {
+      "id": "i-tried-it",
+      "name": "I Tried It",
+      "shape": "First-person experiment with a stated cost or duration.",
+      "example": "Saya coba jalankan sistem ini 30 hari biar kamu nggak usah nebak.",
+      "match": [
+        "\\bI (tried|spent|tested|let|gave|built)\\b",
+        "\\b(saya|aku|gue) (coba|tes|uji|bikin|habisin)\\b",
+        "\\b(for|selama) \\d+ (days|weeks|months|hari|minggu|bulan)\\b",
+        "\\bso you don'?t have to\\b"
+      ]
+    },
+    {
+      "id": "the-question",
+      "name": "The Question",
+      "shape": "Ask the exact search question the viewer is stuck on.",
+      "example": "Kenapa video kamu selalu drop di detik ke-30 padahal topiknya bagus?",
+      "match": [
+        "^(why|how|what|kenapa|bagaimana|gimana|apa)\\b.*\\?$",
+        "\\?$"
+      ]
+    },
+    {
+      "id": "before-after",
+      "name": "Before / After",
+      "shape": "Show visible contrast between old and new state.",
+      "example": "Dulu render 4 jam, sekarang 12 menit dengan setup ini.",
+      "match": [
+        "\\bbefore\\b.*\\bafter\\b",
+        "\\b(dulu|sebelum)\\b.*\\b(sekarang|sesudah)\\b",
+        "\\bthis was\\b.*\\bthis is\\b",
+        "\\bused to\\b"
+      ]
+    },
+    {
+      "id": "the-teardown",
+      "name": "The Teardown",
+      "shape": "Dissect real examples in public.",
+      "example": "Saya bedah 10 video paling viral di niche robotik dan ini polanya.",
+      "match": [
+        "\\b(broke|break|breaking) (it )?down\\b",
+        "\\b(bedah|bongkar|analisis|kupas)\\b",
+        "\\bteardown\\b",
+        "\\banalys(ed|is|e)\\b",
+        "\\bI pulled\\b"
+      ]
+    },
+    {
+      "id": "the-stack",
+      "name": "The Stack",
+      "shape": "Two named tools combined into one workflow.",
+      "example": "Blender plus Python CLI ini ngubah skrip jadi animasi 60fps.",
+      "match": [
+        "\\b\\w+ (plus|\\+|dan) \\w+\\b",
+        "\\b(combine|gabung|kombinasi)\\b",
+        "\\btogether\\b"
+      ]
+    },
+    {
+      "id": "the-warning",
+      "name": "The Warning",
+      "shape": "A concrete cost the viewer is about to pay.",
+      "example": "Jangan upload video lagi sebelum kamu cek satu angka ini.",
+      "match": [
+        "\\bdo not\\b",
+        "\\bdon'?t (upload|post|publish|start)\\b",
+        "\\bjangan (upload|post|mulai|beli|bikin)\\b",
+        "\\b(before you|sebelum kamu)\\b"
+      ]
+    },
+    {
+      "id": "the-list",
+      "name": "The List",
+      "shape": "A counted set with the number up front.",
+      "example": "7 hal yang bakal saya ubah kalau mulai channel dari nol di 2026.",
+      "match": [
+        "^\\d+ \\w+",
+        "\\b(here are|these are|ini) \\d+\\b"
+      ]
+    },
+    {
+      "id": "the-receipt",
+      "name": "The Receipt",
+      "shape": "Show the real artifact/analytics first, explain second.",
+      "example": "Ini bukti grafik retensi video yang tembus 68%.",
+      "match": [
+        "\\bthis is (the|my)\\b",
+        "\\bini (bukti|grafik|data|screenshot)\\b",
+        "\\bscreenshot\\b",
+        "\\bproof\\b",
+        "\\breceipts?\\b"
+      ]
+    },
+    {
+      "id": "the-insider",
+      "name": "The Insider",
+      "shape": "Surface a real signal most people ignore.",
+      "example": "YouTube sebenarnya kasih tahu bagian mana yang bikin penonton cabut.",
+      "match": [
+        "\\b(nobody|almost nobody|most people) (knows?|opens?|uses?)\\b",
+        "\\b(hampir nggak ada|jarang yang|banyak yang belum) (tahu|pakai|buka)\\b",
+        "\\bhidden\\b",
+        "\\btersembunyi\\b"
+      ]
+    },
+    {
+      "id": "the-impossible",
+      "name": "The Impossible Claim",
+      "shape": "State something counter-intuitive, then prove it immediately.",
+      "example": "Kamu bisa bikin seluruh aset 3D video tanpa bayar tool mahal.",
+      "match": [
+        "\\b(without|tanpa)\\b",
+        "\\bnever\\b",
+        "\\b(in one|dalam satu)\\b",
+        "\\b(zero|nol)\\b"
+      ]
+    },
+    {
+      "id": "the-comparison",
+      "name": "The Comparison",
+      "shape": "Two named options, one clear winner.",
+      "example": "PID biasa vs Tustin PID di robot 60fps: ini pemenangnya.",
+      "match": [
+        "\\bvs\\.?\\b",
+        "\\bversus\\b",
+        "\\bwhich (one )?(is|wins)\\b",
+        "\\bmana yang (lebih|menang)\\b"
+      ]
+    },
+    {
+      "id": "the-origin",
+      "name": "The Origin",
+      "shape": "Where a workflow or result actually started.",
+      "example": "Semua video di channel ini dimulai dari satu file 12 baris ini.",
+      "match": [
+        "\\bevery (video|post) .* starts\\b",
+        "\\bsemua (video|proyek) .* (mulai|awal)\\b",
+        "\\bit all (starts|started)\\b",
+        "\\bthe (real )?reason\\b"
+      ]
+    },
+    {
+      "id": "the-deadline",
+      "name": "The Deadline",
+      "shape": "Something concrete is changing right now.",
+      "example": "Cara lama nulis deskripsi bulan ini udah nggak kepake.",
+      "match": [
+        "\\b(this|next) (week|month|year)\\b",
+        "\\b(minggu|bulan|tahun) (ini|depan)\\b",
+        "\\bis changing\\b",
+        "\\bno longer\\b"
+      ]
+    },
+    {
+      "id": "the-direct-address",
+      "name": "The Direct Address",
+      "shape": "Name the exact viewer in the first six words.",
+      "example": "Kalau subscriber kamu masih di bawah 1.000, tonton ini dulu.",
+      "match": [
+        "^(if you|kalau kamu|buat kamu|kalau kalian)\\b",
+        "\\bfor (anyone|everyone|people) who\\b",
+        "\\byou specifically\\b"
+      ]
+    }
+  ]
+}
