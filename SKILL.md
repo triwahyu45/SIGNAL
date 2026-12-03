@@ -1,6 +1,8 @@
 ---
-name: SIGNAL
-description: YouTube Channel Growth, Packaging, Retention Analytics & Outlier Intelligence skill (bilingual EN/ID) with 7 zero-dependency Python 3 CLI tools for hook scoring, title+thumbnail linting, EDL dead-air cutting, chapter validation, retention diagnostics, and channel-relative outlier mining.
+name: signal
+description: YouTube Channel Growth, Packaging, Retention Analytics & Outlier Intelligence skill (bilingual EN/ID) with 7 zero-dependency Python 3 CLI tools for hook scoring, title+thumbnail linting, EDL dead-air cutting, chapter validation, retention diagnostics, and outlier mining. Use when auditing YouTube packaging, retention, or outliers. Do NOT use for drafting full scripts (use scribe).
+license: MIT
+compatibility: Python 3.10+ stdlib (zero external dependencies)
 ---
 
 # Signal — YouTube Channel Growth & Analytics Suite
