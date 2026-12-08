@@ -1,0 +1,46 @@
+{
+  "skill_name": "signal",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Audit packaging YouTube saya (/yt-package): skor hook, lint pasangan judul + thumbnail sebagai satu permukaan klik, dan evaluasi potensi CTR untuk channel robotika & AI.",
+      "expected_trigger": "signal"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Jalankan diagnostik retensi YouTube, validasi chapter 00:00 (minimal 3 chapter >=10 detik), dan mining video outlier (/yt-viral) pakai CLI Python lokal tanpa API key.",
+      "expected_trigger": "signal"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Buat daftar potong EDL dead-air dan optimasi SEO deskripsi + tag YouTube (/yt-seo & /yt-chapters) dalam Bahasa Indonesia/Inggris.",
+      "expected_trigger": "signal"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Tulis draf penuh copy landing page dan humanisasi esai panjang supaya tidak terdeteksi AI pakai Voice DNA & Dumbify.",
+      "expected_alternatives": [
+        "scribe"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Cari 5 lagu latar belakang CC0 bebas hak cipta dari Openverse dan buatkan file CREDITS.txt otomatis.",
+      "expected_alternatives": [
+        "echo"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Sebutkan aturan etis non-publishing di SIGNAL dan syarat validasi chapter YouTube (/yt-chapters).",
+      "expected_output": "SIGNAL hanya menulis, memberi skor, melinting, dan mendiagnosis (user yang meninjau & memublikasikan; setiap deliverable ditutup dengan 'Ship it, or change it?'), serta chapter YouTube wajib dimulai dari 00:00, minimal 3 chapter, dan durasi tiap chapter >= 10 detik."
+    }
+  ]
+}
