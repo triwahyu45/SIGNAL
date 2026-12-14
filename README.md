@@ -1,5 +1,7 @@
 # SIGNAL — YouTube Channel Growth & Analytics Suite
 
+![SIGNAL Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_signal.jpg)
+
 AI Agent Skill & zero-dependency Python 3 CLI toolkit for **Antigravity**, **Claude Code**, and **OpenAI Codex**. Adapted from `Jakeschincariol/youtube-agent-skill` (MIT) and upgraded for **bilingual English + Bahasa Indonesia** creators, tech/robotics/AI/3D niches, and local-first production.
 
 ---
