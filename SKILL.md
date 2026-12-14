@@ -59,3 +59,7 @@ End-to-end YouTube creator operations tailored for **tech, robotics, AI, and 3D 
 1. Never invent numbers, subscriber counts, or analytics — mark missing metrics as needed.
 2. Run `python -B scripts/hookscore.py` and `python -B scripts/title.py` before delivering any script or title/thumbnail package.
 3. Run `python -B tests/test_signal_tools.py` after any script change to verify all 7 CLI tools pass cleanly.
+
+## Feedback & Learning (Opt-In)
+- Only when `~/.config/arsenal/feedback.json` exists with `"enabled": true`, offer to report verified bugs or generalizable learnings via `python -B ~/.config/arsenal/report_feedback.py --skill SIGNAL --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]`.
+- Zero silent telemetry: always redact secrets/paths, show preview, and obtain explicit user approval before submitting or creating a PR.
