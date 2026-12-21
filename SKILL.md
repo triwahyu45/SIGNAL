@@ -60,6 +60,8 @@ End-to-end YouTube creator operations tailored for **tech, robotics, AI, and 3D 
 2. Run `python -B scripts/hookscore.py` and `python -B scripts/title.py` before delivering any script or title/thumbnail package.
 3. Run `python -B tests/test_signal_tools.py` after any script change to verify all 7 CLI tools pass cleanly.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).

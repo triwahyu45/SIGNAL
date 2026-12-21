@@ -47,3 +47,7 @@ git clone https://github.com/triwahyu45/SIGNAL.git ~/.claude/skills/SIGNAL
 ## When to Trigger / Search Keywords
 
 `signal`, `youtube`, `yt-script`, `yt-package`, `yt-viral`, `yt-retention`, `yt-edit`, `yt-chapters`, `yt-shorts`, `yt-seo`, `yt-audit`, `hookscore`, `thumbnail`, `outliers`
+
+## Optional support
+
+ARSENAL skills are free and open source under the MIT License. If you'd like to support maintenance, use [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
