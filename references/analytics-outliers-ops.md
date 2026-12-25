@@ -59,7 +59,7 @@ Keep replies `< 30 words`, pick **1 high-value question to Pin**, and heart gene
 
 ## 5. `/yt-plan` — Capacity-Fit Weekly Schedule
 
-Ask first: **hours available this week** + **assets already half-made**.
+Use known weekly capacity and existing drafts. If unknown, provide the adjustable default schedule below. Ask only when a fixed commitment depends on missing availability.
 Default sustainable week (3 uploads, 4 empty buffer days):
 - **1 Anchor** (deepest value, published on analytics' best day)
 - **1 Cheap Win** (comment follow-up, clip breakdown, or quick demo)
