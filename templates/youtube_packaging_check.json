@@ -1,0 +1,16 @@
+{
+  "video_slug": "my-youtube-upload",
+  "language": "id",
+  "title_candidates": [
+    "Cara Bikin Robot Swerve Sendiri (Biaya & Hasil Nyata)",
+    "Saya Rakit 4-Wheel Swerve Pakai AI — Ini Hasil Tesnya"
+  ],
+  "thumbnail_brief": {
+    "max_words": 3,
+    "overlay_text": "100% AI?",
+    "contrast_pair": ["#0f172a", "#ccff00"]
+  },
+  "hook_0_to_8s": "Jangan beli gearbox mahal sebelum lihat hasil tes swerve 3D ini.",
+  "retention_checkpoints_sec": [8, 30, 60, 180],
+  "edl_dead_air_threshold_db": -36
+}
