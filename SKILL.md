@@ -1,6 +1,6 @@
 ---
 name: signal
-description: "YouTube growth, packaging, retention & outlier intelligence (EN/ID) with 7 stdlib Python CLI tools (hook scoring, title/thumbnail lint, EDL dead-air cut, chapters, retention, outliers). NOT for drafting full scripts (scribe)."
+description: "YouTube growth, packaging, retention & outlier intelligence (EN/ID) with 7 stdlib Python CLI tools (hook scoring, title/thumbnail lint, EDL dead-air cut, chapters, retention, outliers). Use when auditing YouTube titles, thumbnails, hooks, chapters, retention, or outliers. NOT for drafting full scripts (scribe)."
 license: MIT
 compatibility: Python 3.10+ stdlib (zero external dependencies)
 ---
@@ -14,6 +14,7 @@ End-to-end YouTube creator operations tailored for **tech, robotics, AI, and 3D 
 ---
 
 ## 11-Command Matrix
+- **Golden Starter**: [`templates/youtube_packaging_check.json`](templates/youtube_packaging_check.json) (EN/ID title, 0–2s hook, thumbnail contrast, chapters, and retention checklist).
 
 | Workflow | Goal | Reference |
 | :--- | :--- | :--- |
@@ -53,6 +54,25 @@ End-to-end YouTube creator operations tailored for **tech, robotics, AI, and 3D 
 - **Instagram Companion Ops**: Use **`KITSUNE`** for IG DM/Story/MuMu automation.
 
 ---
+
+## Quick Workflow
+
+1. Copy [`templates/youtube_packaging_check.json`](templates/youtube_packaging_check.json) and fill target language, topic, and candidates.
+2. Score hooks and titles via `python -B scripts/hookscore.py --hook "..."` and `python -B scripts/title.py --title "..." --thumb "..."`.
+3. For existing videos, run `deadair.py`, `chapters.py`, or `retention.py` against `.srt` / `retention.csv`.
+4. Deliver ranked recommendations ending with **`Ship it, or change it?`** (never auto-publish).
+
+## Top Pitfalls
+
+- **Title/thumbnail duplication:** Repeating the same words wastes click surface; pair curiosity with clarity.
+- **Invented metrics:** Never guess subscriber counts, CTR, or retention numbers — mark missing data clearly.
+- **Auto-publishing:** Signal lints and diagnoses only; user always approves publication.
+- **Skipping test suite after script edits:** Always run `python -B tests/test_signal_tools.py`.
+
+## Example Prompt → Output
+
+- *Prompt:* "Lint this Indonesian YouTube title + thumbnail pair and score the 0–2s hook."
+- *Output:* `hookscore.py` + `title.py` JSON verdicts, improved packaging pair, and `Ship it, or change it?`
 
 ## Mandatory Self-Audit Gate
 
