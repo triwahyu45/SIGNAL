@@ -1,16 +1,57 @@
 {
   "video_slug": "my-youtube-upload",
   "language": "id",
-  "title_candidates": [
-    "Cara Bikin Robot Swerve Sendiri (Biaya & Hasil Nyata)",
-    "Saya Rakit 4-Wheel Swerve Pakai AI — Ini Hasil Tesnya"
-  ],
+  "variants": {
+    "id": {
+      "title_candidates": [
+        "Cara Bikin Robot Swerve Sendiri (Biaya & Hasil Nyata)",
+        "Saya Rakit 4-Wheel Swerve Pakai AI — Ini Hasil Tesnya"
+      ],
+      "hook_0_to_2s": "Jangan beli gearbox mahal sebelum lihat hasil tes swerve ini.",
+      "thumbnail_text": "100% AI?"
+    },
+    "en": {
+      "title_candidates": [
+        "Building a 4-Wheel Swerve Robot From Scratch (Cost & Test)",
+        "I Designed a 3D-Printed Swerve Drive With AI — Real Track Test"
+      ],
+      "hook_0_to_2s": "Stop buying expensive gearboxes until you see this swerve test.",
+      "thumbnail_text": "REAL TEST"
+    }
+  },
+  "title_checks": {
+    "max_chars_desktop": 60,
+    "max_chars_mobile_safe": 45,
+    "power_words_present": true,
+    "no_title_thumb_duplication": true,
+    "concrete_noun_or_number": true
+  },
+  "hook_checks": {
+    "window_sec": [0, 2],
+    "topic_clarity_on_frame_1": true,
+    "open_loop_created": true,
+    "zero_throat_clearing": true,
+    "min_hookscore_target": 7.5
+  },
   "thumbnail_brief": {
     "max_words": 3,
     "overlay_text": "100% AI?",
-    "contrast_pair": ["#0f172a", "#ccff00"]
+    "contrast_pair": ["#0f172a", "#ccff00"],
+    "min_wcag_ratio": 7.0,
+    "single_focal_subject": true
   },
-  "hook_0_to_8s": "Jangan beli gearbox mahal sebelum lihat hasil tes swerve 3D ini.",
-  "retention_checkpoints_sec": [8, 30, 60, 180],
-  "edl_dead_air_threshold_db": -36
+  "chapters": [
+    { "time": "00:00", "label": "Hook & Hasil Tes" },
+    { "time": "00:35", "label": "Desain & BOM" },
+    { "time": "02:10", "label": "Rakit & Wiring" },
+    { "time": "04:00", "label": "Kalibrasi & Kesimpulan" }
+  ],
+  "retention_targets": {
+    "checkpoints_sec": [8, 30, 60, 180],
+    "hook_leak_max_drop_pct": 25,
+    "cliff_alert_drop_pct": 8,
+    "middle_slide_max_pct_per_min": 5
+  },
+  "edl_dead_air_threshold_db": -36,
+  "publish_gate": "review_only_never_auto_publish"
 }
